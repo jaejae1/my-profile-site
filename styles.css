@@ -1,0 +1,235 @@
+/* Custom Animations and Styles */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(163, 230, 53, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 40px rgba(163, 230, 53, 0.5);
+    }
+}
+
+/* Smooth transitions */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Sections fade-in animation */
+section {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Scroll smooth behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hero section enhancement */
+#home h1 {
+    animation: slideInLeft 1s ease-out;
+}
+
+#home p:first-of-type {
+    animation: fadeInUp 1s ease-out 0.2s both;
+}
+
+/* Button hover effects */
+button, a[role="button"] {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Lime green accent on hover */
+.hover\:border-lime-400\/50:hover {
+    box-shadow: 0 0 20px rgba(163, 230, 53, 0.2);
+}
+
+/* Card styles with improved shadow */
+.border-slate-700 {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Dark mode background enhancement */
+body {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+    background-attachment: fixed;
+}
+
+/* Navigation link active state */
+.nav-link {
+    position: relative;
+    padding-bottom: 2px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #a3e635;
+    transition: width 0.3s ease;
+}
+
+.nav-link.text-lime-400::after,
+.nav-link.dark\:text-lime-400::after {
+    width: 100%;
+}
+
+/* Focus states for accessibility */
+a:focus, button:focus {
+    outline: 2px solid #a3e635;
+    outline-offset: 2px;
+}
+
+/* Section spacing */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    section {
+        padding-top: 100px;
+    }
+}
+
+/* Icon animations */
+@keyframes bounce-subtle {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+.text-5xl, .text-6xl {
+    display: inline-block;
+}
+
+/* Contact section enhancements */
+#contact a[href^="mailto:"] {
+    transition: all 0.3s ease;
+}
+
+#contact a[href^="mailto:"]:hover {
+    transform: scale(1.05);
+}
+
+/* Typography enhancements */
+h1, h2, h3 {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Custom scrollbar - Dark theme */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}
+
+/* Subtle glow effect on cards with border */
+.border-slate-700:hover {
+    border-color: rgba(163, 230, 53, 0.5);
+    box-shadow: 0 4px 20px rgba(163, 230, 53, 0.15);
+}
+
+/* Lime accent text */
+.text-lime-400 {
+    color: #a3e635;
+}
+
+.hover\:text-lime-400:hover {
+    color: #84cc16;
+}
+
+/* Smooth color transitions for dark theme */
+html {
+    color-scheme: dark;
+}
+
+/* Border color transitions */
+.border-slate-700 {
+    border-color: #334155;
+    transition: all 0.3s ease;
+}
+
+/* Enhanced shadow for depth */
+.shadow-2xl {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Backdrop blur for navigation */
+.backdrop-blur-md {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Gradient text effect */
+.bg-gradient-to-r.from-lime-400 {
+    background: linear-gradient(to right, #a3e635, #84cc16);
+}
+
+/* Group hover effect for cards */
+.group:hover .group-hover\:border-lime-400\/50 {
+    border-color: rgba(163, 230, 53, 0.5);
+}
+
+.group:hover .group-hover\:scale-110 {
+    transform: scale(1.1);
+}
+
+.group:hover .group-hover\:bg-slate-600 {
+    background-color: #475569;
+}

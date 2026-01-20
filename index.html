@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jaejae - 프로필</title>
+    <meta name="description" content="jaejae의 개인 프로필 웹사이트">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-white transition-colors duration-300">
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 w-full bg-slate-900/80 backdrop-blur-md border-b border-slate-700/50 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="text-2xl font-bold bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">jaejae</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-400 hover:text-lime-400 transition">홈</a>
+                    <a href="#about" class="nav-link text-gray-400 hover:text-lime-400 transition">소개</a>
+                    <a href="#skills" class="nav-link text-gray-400 hover:text-lime-400 transition">기술</a>
+                    <a href="#projects" class="nav-link text-gray-400 hover:text-lime-400 transition">프로젝트</a>
+                    <a href="#contact" class="nav-link text-gray-400 hover:text-lime-400 transition">연락</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 min-h-screen flex items-center">
+        <div class="max-w-6xl mx-auto w-full">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl sm:text-7xl font-bold mb-6 text-white leading-tight">
+                        It's time to make<br />your software
+                    </h1>
+                    <p class="text-lg text-gray-400 mb-8 leading-relaxed">
+                        What do you want to build, build, iterate, display collaborate on, analyze, learn today?
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#projects" class="px-6 py-3 bg-lime-400 text-slate-900 rounded-lg hover:bg-lime-300 transition text-center font-semibold">
+                            Get Started ↓
+                        </a>
+                        <a href="#contact" class="px-6 py-3 bg-slate-800 border border-slate-700 text-white rounded-lg hover:border-slate-600 transition text-center">
+                            Learn more
+                        </a>
+                    </div>
+                    <p class="text-sm text-gray-500 mt-8">Trusted by software novices - Coders</p>
+                    <div class="flex gap-2 mt-2">
+                        <span class="text-yellow-400">★</span>
+                        <span class="text-yellow-400">★</span>
+                        <span class="text-yellow-400">★</span>
+                        <span class="text-yellow-400">★</span>
+                        <span class="text-yellow-400">★</span>
+                        <span class="text-gray-400 ml-2">4.8</span>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <div class="relative">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-lime-400/20 to-slate-600/20 rounded-2xl blur-2xl"></div>
+                        <div class="relative w-80 h-80 bg-slate-800 border border-slate-700 rounded-2xl flex items-center justify-center shadow-2xl">
+                            <div class="absolute inset-0 bg-gradient-to-br from-slate-700/50 to-slate-900/50 rounded-2xl"></div>
+                            <div class="relative text-center">
+                                <div class="text-6xl mb-2">💻</div>
+                                <p class="text-sm text-gray-400">프로필 이미지</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-white">About</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-lg text-gray-400 mb-6 leading-relaxed">
+                        저는 현재 비개발자로 다양한 분야의 경험을 쌓고 있습니다. 이 웹사이트는 저의 포트폴리오이며, 앞으로 진행할 프로젝트와 성과들을 보여드릴 예정입니다.
+                    </p>
+                    <p class="text-lg text-gray-400 mb-6 leading-relaxed">
+                        개인 프로젝트, 협업 경험, 그리고 다양한 기술 스택을 통해 지속적으로 성장하고 있습니다.
+                    </p>
+                    <p class="text-lg text-gray-400 leading-relaxed">
+                        저에 대해 더 알고 싶으시다면, 아래 섹션들을 살펴보시거나 직접 연락 주세요.
+                    </p>
+                </div>
+                <div class="flex justify-center">
+                    <div class="w-80 h-80 bg-slate-800 border border-slate-700 rounded-2xl flex items-center justify-center shadow-2xl hover:border-lime-400/50 transition">
+                        <div class="text-center">
+                            <div class="text-6xl mb-2">👤</div>
+                            <p class="text-sm text-gray-400">프로필 이미지</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-white">Skills</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- HTML Card -->
+                <div class="bg-slate-800 border border-slate-700 p-8 rounded-xl hover:border-lime-400/50 transition group">
+                    <div class="text-5xl mb-4 group-hover:scale-110 transition">📄</div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">HTML</h3>
+                    <p class="text-gray-400">
+                        웹 페이지의 구조를 정의하는 마크업 언어입니다.
+                    </p>
+                </div>
+                <!-- CSS Card -->
+                <div class="bg-slate-800 border border-slate-700 p-8 rounded-xl hover:border-lime-400/50 transition group">
+                    <div class="text-5xl mb-4 group-hover:scale-110 transition">🎨</div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">CSS</h3>
+                    <p class="text-gray-400">
+                        웹 페이지의 스타일링과 레이아웃을 담당합니다.
+                    </p>
+                </div>
+                <!-- JavaScript Card -->
+                <div class="bg-slate-800 border border-slate-700 p-8 rounded-xl hover:border-lime-400/50 transition group">
+                    <div class="text-5xl mb-4 group-hover:scale-110 transition">⚡</div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">JavaScript</h3>
+                    <p class="text-gray-400">
+                        인터랙티브한 웹 경험을 만드는 프로그래밍 언어입니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-white">Projects</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-slate-800 border border-slate-700 rounded-xl overflow-hidden hover:border-lime-400/50 transition group">
+                    <div class="h-40 bg-slate-700 flex items-center justify-center group-hover:bg-slate-600 transition">
+                        <span class="text-5xl">🌐</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">프로젝트 1</h3>
+                        <p class="text-gray-400 mb-4">
+                            이 프로젝트에 대한 설명을 작성하세요.
+                        </p>
+                        <p class="text-sm mb-4">
+                            <span class="bg-slate-700 text-gray-300 px-2 py-1 rounded mr-2">HTML</span>
+                            <span class="bg-slate-700 text-gray-300 px-2 py-1 rounded">CSS</span>
+                        </p>
+                        <a href="#" class="text-lime-400 hover:text-lime-300 font-semibold">자세히 보기 →</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-slate-800 border border-slate-700 rounded-xl overflow-hidden hover:border-lime-400/50 transition group">
+                    <div class="h-40 bg-slate-700 flex items-center justify-center group-hover:bg-slate-600 transition">
+                        <span class="text-5xl">🚀</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">프로젝트 2</h3>
+                        <p class="text-gray-400 mb-4">
+                            이 프로젝트에 대한 설명을 작성하세요.
+                        </p>
+                        <p class="text-sm mb-4">
+                            <span class="bg-slate-700 text-gray-300 px-2 py-1 rounded mr-2">JavaScript</span>
+                            <span class="bg-slate-700 text-gray-300 px-2 py-1 rounded">React</span>
+                        </p>
+                        <a href="#" class="text-lime-400 hover:text-lime-300 font-semibold">자세히 보기 →</a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="bg-slate-800 border border-slate-700 rounded-xl overflow-hidden hover:border-lime-400/50 transition group">
+                    <div class="h-40 bg-slate-700 flex items-center justify-center group-hover:bg-slate-600 transition">
+                        <span class="text-5xl">💡</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">프로젝트 3</h3>
+                        <p class="text-gray-400 mb-4">
+                            이 프로젝트에 대한 설명을 작성하세요.
+                        </p>
+                        <p class="text-sm mb-4">
+                            <span class="bg-slate-700 text-gray-300 px-2 py-1 rounded mr-2">UI/UX</span>
+                            <span class="bg-slate-700 text-gray-300 px-2 py-1 rounded">Design</span>
+                        </p>
+                        <a href="#" class="text-lime-400 hover:text-lime-300 font-semibold">자세히 보기 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-white">Contact</h2>
+            <div class="bg-slate-800 border border-slate-700 rounded-xl p-8 md:p-12">
+                <div class="text-center mb-8">
+                    <p class="text-lg text-gray-400 mb-6">
+                        프로젝트 협업, 피드백, 또는 단순한 인사말이 있으신가요? 아래를 통해 연락 주세요.
+                    </p>
+                </div>
+                <div class="flex flex-col md:flex-row gap-6 justify-center">
+                    <a href="mailto:a.b@c.com" class="flex-1 px-8 py-4 bg-lime-400 text-slate-900 rounded-lg hover:bg-lime-300 transition text-center font-semibold">
+                        📧 이메일 보내기
+                    </a>
+                    <button onclick="copyEmail()" class="flex-1 px-8 py-4 bg-slate-700 border border-slate-600 text-white rounded-lg hover:border-lime-400/50 transition font-semibold">
+                        📋 이메일 복사
+                    </button>
+                </div>
+                <div class="mt-12 pt-8 border-t border-slate-700">
+                    <h3 class="text-xl font-bold mb-6 text-center text-white">소셜 미디어</h3>
+                    <div class="flex justify-center gap-6">
+                        <a href="#" class="text-gray-400 hover:text-lime-400 transition">
+                            <span class="text-3xl">🔗</span>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-lime-400 transition">
+                            <span class="text-3xl">👨‍💻</span>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-lime-400 transition">
+                            <span class="text-3xl">💼</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 border-t border-slate-800 text-gray-500 py-8 px-4 text-center">
+        <p>&copy; 2026 jaejae. 모든 권리 보유.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
